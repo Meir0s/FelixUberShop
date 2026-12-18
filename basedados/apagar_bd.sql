@@ -1,0 +1,15 @@
+USE FelixUberShop;
+
+SET FOREIGN_KEY_CHECKS = 0;
+
+DROP TABLE IF EXISTS encomenda_produto;
+DROP TABLE IF EXISTS historico_carteira;
+DROP TABLE IF EXISTS promocao;
+DROP TABLE IF EXISTS encomenda;
+DROP TABLE IF EXISTS produto;
+DROP TABLE IF EXISTS carteira;
+DROP TABLE IF EXISTS utilizador;
+
+SET FOREIGN_KEY_CHECKS = 1;
+
+DROP DATABASE FelixUberShop;
